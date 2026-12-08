@@ -1,0 +1,12 @@
+#Desafio pseudocodigo4
+inteiro a, b, c
+ler(a, b)
+
+se a == b:
+    c <- a + b
+senao:
+    c <- a * b
+escrever(c)
+
+
+    

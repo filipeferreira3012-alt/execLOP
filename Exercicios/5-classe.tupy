@@ -1,0 +1,14 @@
+#classe
+tipo Usuario
+    cadeia tds0
+    cadeia docente
+    inteiro ucs
+
+Usuario a <- Usuario()
+a.tds01 <- "1 Semestre"
+a.docente <- "tiago"
+a.ucs <- 2 
+
+escrever(Usuario)
+escrever(a.tds01 , a.docente, a.ucs)
+

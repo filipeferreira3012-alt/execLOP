@@ -1,0 +1,13 @@
+#Fluxo-Banco
+real saldo <-10.0
+real divida <-3.0
+real novoSaldo <- saldo - divida
+
+saldo <- novoSaldo
+divida <- 0.0
+
+se saldo < 0.0:
+    escrever("Valor do saldo é R$", saldo, " Está em divida")
+senao:
+    escrever("valor do seu saldo é: R$", saldo)
+    

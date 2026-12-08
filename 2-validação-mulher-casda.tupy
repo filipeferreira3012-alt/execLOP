@@ -1,0 +1,16 @@
+#Desafio pseudocodigo2
+cadeia nome, estCivil
+caracter sexo
+ler(nome, estCivil, sexo)
+se sexo == 'F':
+    se estCivil== "CASADA":
+        escrever("Mulher e CASADA")
+    senao:
+        escrever("Mulher e Solteira")
+senao:
+    se estCivil == "CASADO":
+        escrever("Homem e CASADO")
+    senao:
+        escrever("Homem e Solteiro")
+
+    

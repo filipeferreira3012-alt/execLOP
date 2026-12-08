@@ -1,0 +1,9 @@
+#Fluxo-Banco
+real a, b, c
+ler(a, b, c)
+se a + b > c:
+    escrever("Soma do A + B =", a+b, "é menor que C =", c)
+
+senao:
+    escrever("Soma de a + b =" , a + b, "È maior que C = ",c) 
+    

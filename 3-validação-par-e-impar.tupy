@@ -1,0 +1,11 @@
+#Desafio pseudocodigo3
+real n
+ler(n)
+
+se n mod 2.0:
+    escrever("Impar")
+senao:
+    escrever("Par")
+
+
+    

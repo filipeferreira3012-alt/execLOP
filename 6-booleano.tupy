@@ -1,0 +1,15 @@
+#Declarar booleano e atribui o valor verdadeiro ou falso ao booleano
+
+lógico Afirmaçao1 <- falso
+lógico Afirmaçao2<- verdadeiro
+
+#Testa os valores Afirmaçao1 e Afirmaçao2
+
+se Afirmaçao1=verdadeiro e Afirmaçao2=verdadeiro:
+    escrever("Ambos são VERDADEIROS")
+
+senão se Afirmaçao1 != Afirmaçao2 :
+    escrever("Um dos booleanos é diferente")
+
+senão:
+    escrever("Ambos são falsos")

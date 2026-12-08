@@ -1,0 +1,15 @@
+#Fluxo 3
+inteiro a 
+inteiro b 
+inteiro c 
+
+ler(a, b, c)
+se a > b:
+    se a > c:
+        escrever("a é o maior valor")
+senão:
+    se b > c:
+        escrever("b é o maior valor")
+    senao:
+        escrever("c é o maoior valor")
+

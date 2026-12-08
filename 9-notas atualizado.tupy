@@ -1,0 +1,14 @@
+#Declara a variável nota
+real nota
+
+#Recebe a variável
+
+ler(nota)
+
+se nota>= 0.0 e nota < 10.0:    
+    se nota>=7.0: escrever("Aprovado")
+    se nota>=5.0 e nota < 7.0: escrever("Recuperação.")
+    se nota < 5.0: escrever("Reprovado.")
+    
+senão:
+    escrever("Insira uma nota válida.")
